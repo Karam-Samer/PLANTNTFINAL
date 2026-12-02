@@ -1,0 +1,1 @@
+import"./main-CK2AHKRU.js";import{t as E}from"./chunk-BPD-yRHh.js";export{E as AboutUsComponent};
