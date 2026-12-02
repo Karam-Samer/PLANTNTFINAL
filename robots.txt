@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://plantnt.com/sitemap.xml
+Sitemap: https://karam-samer.github.io/PLANTNTFINAL/sitemap.xml
