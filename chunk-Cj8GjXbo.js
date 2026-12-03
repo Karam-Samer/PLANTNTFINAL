@@ -1,0 +1,1 @@
+import"./main-JGFAWQJN.js";import{t as E}from"./chunk-BmIyVYCk.js";export{E as AboutUsComponent};
